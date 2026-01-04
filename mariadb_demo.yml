@@ -1,0 +1,425 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+
+  # Specify a command to be executed
+  # like `/bin/bash -l`, `ls`, or any other commands
+  # the default is bash for Linux
+  # or powershell.exe for Windows
+  command: powershell.exe
+  
+  # Specify the current working directory path
+  # the default is the current working directory path
+  cwd: C:\Users\LENOVO
+  
+  # Export additional ENV variables
+  env:
+    recording: true
+  
+  # Explicitly set the number of columns
+  # or use `auto` to take the current
+  # number of columns of your shell
+  cols: 120
+  
+  # Explicitly set the number of rows
+  # or use `auto` to take the current
+  # number of rows of your shell
+  rows: 30
+  
+  # Amount of times to repeat GIF
+  # If value is -1, play once
+  # If value is 0, loop indefinitely
+  # If value is a positive number, loop n times
+  repeat: 0
+  
+  # Quality
+  # 1 - 100
+  quality: 100
+  
+  # Delay between frames in ms
+  # If the value is `auto` use the actual recording delays
+  frameDelay: auto
+  
+  # Maximum delay between frames in ms
+  # Ignored if the `frameDelay` isn't set to `auto`
+  # Set to `auto` to prevent limiting the max idle time
+  maxIdleTime: 2000
+  
+  # The surrounding frame box
+  # The `type` can be null, window, floating, or solid`
+  # To hide the title use the value null
+  # Don't forget to add a backgroundColor style with a null as type
+  frameBox:
+    type: floating
+    title: Terminalizer
+    style:
+      border: 0px black solid
+      # boxShadow: none
+      # margin: 0px
+  
+  # Add a watermark image to the rendered gif
+  # You need to specify an absolute path for
+  # the image on your machine or a URL, and you can also
+  # add your own CSS styles
+  watermark:
+    imagePath: null
+    style:
+      position: absolute
+      right: 15px
+      bottom: 15px
+      width: 100px
+      opacity: 0.9
+  
+  # Cursor style can be one of
+  # `block`, `underline`, or `bar`
+  cursorStyle: block
+  
+  # Font family
+  # You can use any font that is installed on your machine
+  # in CSS-like syntax
+  fontFamily: "Monaco, Lucida Console, Ubuntu Mono, Monospace"
+  
+  # The size of the font
+  fontSize: 12
+  
+  # The height of lines
+  lineHeight: 1
+  
+  # The spacing between letters
+  letterSpacing: 0
+  
+  # Theme
+  theme:
+    background: "transparent"
+    foreground: "#afafaf"
+    cursor: "#c7c7c7"
+    black: "#232628"
+    red: "#fc4384"
+    green: "#b3e33b"
+    yellow: "#ffa727"
+    blue: "#75dff2"
+    magenta: "#ae89fe"
+    cyan: "#708387"
+    white: "#d5d5d0"
+    brightBlack: "#626566"
+    brightRed: "#ff7fac"
+    brightGreen: "#c8ed71"
+    brightYellow: "#ebdf86"
+    brightBlue: "#75dff2"
+    brightMagenta: "#ae89fe"
+    brightCyan: "#b1c6ca"
+    brightWhite: "#f9f9f4"
+  
+# Records, feel free to edit them
+records:
+  - delay: 37130
+    content: "\e[2J\e[m\e[HWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\e]0;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\a\e[?25h"
+  - delay: 24
+    content: "\e[25l\e[6;1H\e[?25h"
+  - delay: 17099
+    content: 'PS C:\Users\LENOVO> '
+  - delay: 12918
+    content: "\e[?25l"
+  - delay: 22
+    content: "\e[93mm\e[?25h"
+  - delay: 80
+    content: "\e[m\e[?25l"
+  - delay: 13
+    content: "\e[93m\bmy\e[?25h"
+  - delay: 1459
+    content: "\e[m\e[?25l"
+  - delay: 16
+    content: "\e[93m\e[6;21Hmys\e[?25h"
+  - delay: 1478
+    content: "\e[m\e[?25l"
+  - delay: 9
+    content: "\e[93m\e[6;21Hmysq\e[?25h"
+  - delay: 378
+    content: "\e[m\e[?25l"
+  - delay: 14
+    content: "\e[93m\e[6;21Hmysql\e[?25h"
+  - delay: 1442
+    content: "\e[m\e[?25l"
+  - delay: 14
+    content: "\e[93m\e[6;21Hmysql\e[m \e[?25h"
+  - delay: 837
+    content: "\e[?25l"
+  - delay: 12
+    content: "\e[93m\e[6;21Hmysql\e[m \e[90m-\e[?25h"
+  - delay: 1503
+    content: "\e[m\e[?25l"
+  - delay: 22
+    content: "\e[93m\e[6;21Hmysql\e[m \e[90m-u\e[?25h"
+  - delay: 409
+    content: "\e[m\e[?25l"
+  - delay: 9
+    content: "\e[93m\e[6;21Hmysql\e[m \e[90m-u\e[m \e[?25h"
+  - delay: 647
+    content: "\e[?25l"
+  - delay: 13
+    content: "\e[93m\e[6;21Hmysql\e[m \e[90m-u\e[m r\e[?25h"
+  - delay: 282
+    content: "\e[?25l"
+  - delay: 16
+    content: "\e[93m\e[6;21Hmysql\e[m \e[90m-u\e[m ro\e[?25h"
+  - delay: 171
+    content: "\e[?25l"
+  - delay: 16
+    content: "\e[93m\e[6;21Hmysql\e[m \e[90m-u\e[m roo\e[?25h"
+  - delay: 352
+    content: "\e[?25l"
+  - delay: 26
+    content: "\e[93m\e[6;21Hmysql\e[m \e[90m-u\e[m root\e[?25h"
+  - delay: 469
+    content: "\e[?25l"
+  - delay: 17
+    content: "\e[93m\e[6;21Hmysql\e[m \e[90m-u\e[m root \e[?25h"
+  - delay: 1875
+    content: "\e[?25l"
+  - delay: 19
+    content: "\e[93m\e[6;21Hmysql\e[m \e[90m-u\e[m root \e[90m-\e[?25h"
+  - delay: 276
+    content: "\e[m\e[?25l"
+  - delay: 33
+    content: "\e[93m\e[6;21Hmysql\e[m \e[90m-u\e[m root \e[90m-p\e[?25h"
+  - delay: 1351
+    content: "\e[m\r\n"
+  - delay: 1213
+    content: E
+  - delay: 11
+    content: 'nter password: '
+  - delay: 1956
+    content: '*'
+  - delay: 234
+    content: '*'
+  - delay: 569
+    content: '*'
+  - delay: 216
+    content: '*'
+  - delay: 1261
+    content: "\r\n"
+  - delay: 610
+    content: Welcome to the MariaDB monitor.  Commands end with ; or \g.
+  - delay: 17
+    content: "\r\n"
+  - delay: 15
+    content: "Your MariaDB connection id is 7\e[47X\r\nServer version: 12.0.2-MariaDB mariadb.org binary distribution\e[16X\r\n\e[78X\r\nCopyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.\e[10X\r\n\e[78X\r\nType 'help;' or '\\h' for help. Type '\\c' to clear the current input statement.\r\n\e[78X\r\nMariaDB [(none)]> \e[60X"
+  - delay: 100466
+    content: U
+  - delay: 291
+    content: S
+  - delay: 327
+    content: E
+  - delay: 481
+    content: ' '
+  - delay: 2075
+    content: p
+  - delay: 196
+    content: e
+  - delay: 272
+    content: r
+  - delay: 277
+    content: p
+  - delay: 382
+    content: u
+  - delay: 168
+    content: s
+  - delay: 1196
+    content: ;
+  - delay: 520
+    content: "\r\n"
+  - delay: 50
+    content: Database changed
+  - delay: 17
+    content: "\r\nMariaDB [perpus]> "
+  - delay: 3910
+    content: S
+  - delay: 417
+    content: H
+  - delay: 315
+    content: O
+  - delay: 304
+    content: W
+  - delay: 1143
+    content: ' '
+  - delay: 512
+    content: T
+  - delay: 284
+    content: A
+  - delay: 249
+    content: B
+  - delay: 410
+    content: L
+  - delay: 487
+    content: E
+  - delay: 163
+    content: S
+  - delay: 1896
+    content: ;
+  - delay: 1058
+    content: "\r\n"
+  - delay: 61
+    content: +-----------------------------------+
+  - delay: 17
+    content: "\r\n| Tables_in_perpus                  |\r\n+-----------------------------------+\r\n| anggota                           |\r\n| buku                              |\r\n| p\e[34X"
+  - delay: 16
+    content: "\r| peminjaman                        |\r\n| v_laporan_peminjaman_bulanan_2025 |\r\n+-----------------------------------+\r\n"
+  - delay: 15
+    content: "\e[25l4 rows in set (0.057 sec)\r\n\e[25X\r\nMariaDB [perpus]>        \e[29;19H\e[?25h"
+  - delay: 36197
+    content: s
+  - delay: 235
+    content: e
+  - delay: 897
+    content: "\b \b"
+  - delay: 214
+    content: "\b \b"
+  - delay: 1305
+    content: S
+  - delay: 254
+    content: E
+  - delay: 736
+    content: L
+  - delay: 249
+    content: E
+  - delay: 357
+    content: C
+  - delay: 261
+    content: T
+  - delay: 560
+    content: ' '
+  - delay: 858
+    content: '8'
+  - delay: 344
+    content: ' '
+  - delay: 332
+    content: F
+  - delay: 217
+    content: R
+  - delay: 458
+    content: O
+  - delay: 265
+    content: M
+  - delay: 204
+    content: ' '
+  - delay: 3783
+    content: a
+  - delay: 204
+    content: 'n'
+  - delay: 429
+    content: g
+  - delay: 383
+    content: o
+  - delay: 325
+    content: t
+  - delay: 606
+    content: a
+  - delay: 1292
+    content: ;
+  - delay: 1000
+    content: "\b \b"
+  - delay: 181
+    content: "\b \b"
+  - delay: 180
+    content: "\b \b"
+  - delay: 170
+    content: "\b \b"
+  - delay: 186
+    content: "\b \b"
+  - delay: 178
+    content: "\b \b"
+  - delay: 172
+    content: "\b \b"
+  - delay: 172
+    content: "\b \b"
+  - delay: 169
+    content: "\b \b"
+  - delay: 177
+    content: "\b \b"
+  - delay: 163
+    content: "\b \b"
+  - delay: 178
+    content: "\b \b"
+  - delay: 171
+    content: "\b \b"
+  - delay: 210
+    content: "\b \b"
+  - delay: 1242
+    content: '*'
+  - delay: 502
+    content: ' '
+  - delay: 650
+    content: F
+  - delay: 217
+    content: R
+  - delay: 711
+    content: O
+  - delay: 209
+    content: M
+  - delay: 244
+    content: ' '
+  - delay: 568
+    content: a
+  - delay: 155
+    content: 'n'
+  - delay: 276
+    content: g
+  - delay: 167
+    content: g
+  - delay: 535
+    content: o
+  - delay: 385
+    content: t
+  - delay: 168
+    content: a
+  - delay: 886
+    content: ;
+  - delay: 483
+    content: "\r\n"
+  - delay: 46
+    content: "+------------+--------------+-------------------+-------------+\r\n| id_anggota | nama         | alamat            | no_telepon  |\r\n+------------+--------------+-------------------+-------------+"
+  - delay: 10
+    content: "\r\n|          1 | Budi Santoso | Jl. Melati No. 10 | 08123456789 |"
+  - delay: 16
+    content: "\r\n|          2 | Siti Aminah  | Jl. Anggrek No. 5 | 08129876543 |"
+  - delay: 11
+    content: "\r\n|          3 | Andi Pratama | Jl.\e[1C"
+  - delay: 7
+    content: "Kenanga No. 7 | 08137778899 |\r\n+------------+--------------+-------------------+-------------+"
+  - delay: 5
+    content: "\r\n3 rows in set (0.047 sec)\r\n"
+  - delay: 14
+    content: "\nMariaDB [perpus]>\e[1C"
+  - delay: 29330
+    content: e
+  - delay: 768
+    content: x
+  - delay: 885
+    content: i
+  - delay: 373
+    content: t
+  - delay: 7257
+    content: "\r\nBye"
+  - delay: 22
+    content: "\r\n"
+  - delay: 471
+    content: 'PS C:\Users\LENOVO> '
+  - delay: 553348
+    content: "\e[?25l"
+  - delay: 24
+    content: "\e[93me\e[?25h"
+  - delay: 915
+    content: "\e[m\e[?25l"
+  - delay: 25
+    content: "\e[93m\bex\e[?25h"
+  - delay: 761
+    content: "\e[m\e[?25l"
+  - delay: 25
+    content: "\e[93m\e[30;21Hexi\e[?25h"
+  - delay: 493
+    content: "\e[m\e[?25l"
+  - delay: 23
+    content: "\e[92m\e[30;21Hexit\e[?25h"
+  - delay: 3794
+    content: "\e[25l\e[m\e[H\e[K\r\nType 'help;' or '\\h' for help. Type '\\c' to clear the current input statement.\e[K\r\n\e[K\r\nMariaDB [(none)]> USE perpus;\e[K\r\nDatabase changed\e[K\r\nMariaDB [perpus]> SHOW TABLES;\e[K\r\n+-----------------------------------+\e[K\r\n| Tables_in_perpus                  |\e[K\r\n+-----------------------------------+\e[K\r\n| anggota                           |\e[K\r\n| buku                              |\e[K\r\n| peminjaman                        |\e[K\r\n| v_laporan_peminjaman_bulanan_2025 |\e[K\r\n+-----------------------------------+\e[K\r\n4 rows in set (0.057 sec)\e[K\r\n\e[K\r\nMariaDB [perpus]> SELECT * FROM anggota;\e[K\r\n+------------+--------------+-------------------+-------------+\e[K\r\n| id_anggota | nama         | alamat            | no_telepon  |\e[K\r\n+------------+--------------+-------------------+-------------+\e[K\r\n|          1 | Budi Santoso | Jl. Melati No. 10 | 08123456789 |\e[K\r\n|          2 | Siti Aminah  | Jl. Anggrek No. 5 | 08129876543 |\e[K\r\n|          3 | Andi Pratama | Jl. Kenanga No. 7 | 08137778899 |\e[K\r\n+------------+--------------+-------------------+-------------+\e[K\r\n3 rows in set (0.047 sec)\e[K\r\n\e[K\r\nMariaDB [perpus]> exit\e[K\r\nBye\e[K\r\nPS C:\\Users\\LENOVO> \e[92mexit\e[m\e[K\r\n\e[K\e[24C\e[?25h"
+  - delay: 28
+    content: "\r"
